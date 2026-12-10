@@ -394,7 +394,7 @@ FEATURES ↓
 }
 
 .feature{
-    width: calc(100% 3);
+    width: calc(100% / 3);
 }
 
 
@@ -439,6 +439,11 @@ QUALITY WORK ↓
 
 */
 
+.row{
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+}
 .section__tag{
     font-size: 16px;
     color: #6415ff;
@@ -495,6 +500,19 @@ QUALITY WORK ↓
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+
+.quality__description{
+    width: 50%;
+    padding-right: 48px;
+    text-align: left;
+}
+.quality__img--wrapper{
+    width: 50%;
+}
+#quality .section__title,
+#quality .section__para{
+    text-align: center;
 }
 
 
