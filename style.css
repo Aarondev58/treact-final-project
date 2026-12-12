@@ -555,25 +555,55 @@ STEPS ↓
     width: 100%;
 }
 
-.section__tag{
-    font-size: 16px;
-    color: #6415ff;
-    letter-spacing: 1.6px;
-    font-weight: 700;
-    text-transform: uppercase;
-    margin: 0;
-    padding: o;
-    box-sizing: border-box;
-    font-family: "Inter", sans-serif;
+.steps__img--wrapper {
+    display: flex;
+    position: relative;
 }
 
-.section__title{
-    font-size: 48px;
-    font-weight: 900;
-    color: rgb (36, 62, 99);
-    line-height: 1.5;
-    margin: 16px 0;
-    letter-spacing: 0.25em;
+.steps__img--wrapper,
+.steps__description{
+    width: 50%;
+}
+
+.steps__description{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-left: 64px;
+    margin-left: 24px;
+    max-width: 320px;
+}
+
+#steps .section__title{
+    text-align: left;
+}
+
+.steps__grid
+ {
+    position: absolute;
+    bottom: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 10rem;
+    height: 10rem;
+    opacity: 0.8;
+    z-index: -10;
+    color: rgb(100, 21, 255);
+    fill: currentColor;
+}
+
+.step__number{
+    color: #cbd5e0;
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.steps{
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    margin-top: 32px;
 }
 
 
