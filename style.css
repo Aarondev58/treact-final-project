@@ -696,6 +696,10 @@ width: 50%;
     flex-direction: column;
 }
 
+.value__img--red{
+    background-color: #feb2b2;
+}
+
 
 
 /*
