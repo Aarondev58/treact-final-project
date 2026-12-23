@@ -142,7 +142,7 @@ nav {
 
 .nav__link--primary {
       margin: 0;
-    padding: 18px 32px;
+    padding: 10px 32px;
     margin-top: 2px;
     border-radius: 9999px;
     background-color: #6415ff;
@@ -305,7 +305,7 @@ header .row {
 }
 
 .header__email--btn:hover{
-    background-color: #3c0d99;
+    background-color: rgb(60,13, 153);
 }
 
 
@@ -920,6 +920,14 @@ TESTIMONIALS ↓
 
 .testimonial{
     margin-top: 40px;
+}
+
+.section__tag{
+    font-size: 16px;
+    color: #6415ff;
+    letter-spacing: 1.6px;
+    font-weight: 700;
+    text-transform: uppercase;
 }
 
 .testimonials__img{
