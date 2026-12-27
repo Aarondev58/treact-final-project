@@ -1553,10 +1553,16 @@ MOBILE RESPONSIVENESS ↓
         margin-right: 0;
     }
     .footer__column{
-        width: auto;
-        padding: 0 16px;
-        text-align: center;
+        width: 50%;
         align-items: center;
+    }
+    .footer__columns{
+        justify-content: center;
+    }
+    .footer__bottom{
+        flex-direction: column;
+        gap: 32px;
+        text-align: center;
     }
 
 }
