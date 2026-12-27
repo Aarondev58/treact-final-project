@@ -458,13 +458,11 @@ QUALITY WORK ↓
 }
 
 .section__title{
-    line-height: 1.25;
     font-size: 48px;
     font-weight: 900;
     color: rgb (36, 62, 99);
     margin: 16px 0;
-    letter-spacing: 0.025em;
-    align-items: center;
+    letter-spacing: 0.025em
 }
 
 .section__para{
@@ -501,7 +499,7 @@ QUALITY WORK ↓
 #quality .row {
     display: flex;
     justify-content: space-between;
-    align-items: star;
+    align-items: start;
 }
 
 .quality__description{
@@ -519,8 +517,8 @@ QUALITY WORK ↓
     width: 50%;
 }
 #quality .section__title,
-#quality .section__para{
-      text-align: left;
+#values .section__title{
+      line-height: 1.25;
 }
 
 .quality__grid{
@@ -1334,6 +1332,9 @@ MOBILE RESPONSIVENESS ↓
         padding: 32px 8px;
         margin: 0 16px;
     }
+    .feature{
+        width: 50%;
+    }
     }
 
 
@@ -1365,6 +1366,9 @@ MOBILE RESPONSIVENESS ↓
         flex-wrap: wrap;
         gap: 24px;
     }
+    .feature{
+        width: 100%;
+    }
 }
 
 @media(max-width: 640px) {
@@ -1379,9 +1383,6 @@ MOBILE RESPONSIVENESS ↓
     main {
         margin-bottom: 80px;
     }  
-}
-
-@media(max-width: 640px){
     .header__email--input{
         position: static;
         padding: 16px 0;
@@ -1397,9 +1398,6 @@ MOBILE RESPONSIVENESS ↓
         align-items: center;
         text-align: center;
     }
-}
-
-@media(max-width: 640px){
     .header__email--btn{
         width: 100%;
         padding: 16px 0;
@@ -1414,5 +1412,11 @@ MOBILE RESPONSIVENESS ↓
     .header__email{
         flex-direction: column;
         height: auto;
+    }
+    .feature{
+        width: 100%;
+    }
+    .section__title{
+        font-size: 30px;
     }
 }
