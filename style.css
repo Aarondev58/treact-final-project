@@ -465,6 +465,15 @@ QUALITY WORK ↓
     letter-spacing: 0.025em
 }
 
+#quality .section__title,
+#quality .section__para{
+    text-align: left;
+}
+
+#quality .section__title{
+    max-width: 500px;
+}
+
 .section__para{
     font-size: 18px;
     font-weight: 500;
@@ -499,7 +508,7 @@ QUALITY WORK ↓
 #quality .row {
     display: flex;
     justify-content: space-between;
-    align-items: start;
+    align-items: center;
 }
 
 .quality__description{
@@ -514,7 +523,7 @@ QUALITY WORK ↓
     margin: 0 56px;
     z-index: 2;
     display: flex;
-    width: 50%;
+    width: 45%;
 }
 #quality .section__title,
 #values .section__title{
@@ -1418,5 +1427,10 @@ MOBILE RESPONSIVENESS ↓
     }
     .section__title{
         font-size: 30px;
+        line-height: 1.25;
+    }
+    .header__customers--title{
+        font-size: 14px;
+        letter-spacing: 0.05em;
     }
 }
